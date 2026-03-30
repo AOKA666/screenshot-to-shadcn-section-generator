@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next';
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: 'https://screenshot-to-shadcn-section-generator.vercel.app',
+      url: 'https://screenshot-to-shadcn-section-genera.vercel.app',
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1

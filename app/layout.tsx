@@ -1,15 +1,22 @@
 import type { Metadata } from 'next';
 import './globals.css';
 
-const siteUrl = 'https://screenshot-to-shadcn-section-generator.vercel.app';
-const title = 'Screenshot-to-Shadcn Section Generator';
+const siteUrl = 'https://screenshot-to-shadcn-section-genera.vercel.app';
+const title = 'Screenshot to shadcn/ui Section Generator';
 const description =
-  'Upload a landing page screenshot and generate clean shadcn/ui + Tailwind single-section code for Next.js workflows.';
+  'Upload a landing page screenshot and convert it into clean shadcn/ui + Tailwind section code for Next.js workflows.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+  keywords: [
+    'screenshot to shadcn',
+    'screenshot to shadcn ui',
+    'screenshot to tailwind',
+    'section generator',
+    'nextjs ui generator'
+  ],
   alternates: { canonical: '/' },
   openGraph: {
     title,
